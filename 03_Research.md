@@ -50,7 +50,7 @@ Kumar, T., Post, A., and Ray, I. ["Flows, leaks, and blockages in informational 
 
 "(Un)Willing Partners? Citizen-bureaucrat collaboration in capacity-constrained settings" w/ G. Kruks-Wisner and D. Saunik. 
 
-["Institutional capacity for development: an analytical framework"](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099635001072670597) w/ G. Kim, R. Ramalho, and S. Russell. Development policy review for *World Bank Policy Research Working Paper*.
+["Institutional capacity for development: an analytical framework"](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099635001072670597) w/ G. Kim, R. Ramalho, and S. Russell. *World Bank Policy Research Working Paper*.
 
 ## Other writing
 
