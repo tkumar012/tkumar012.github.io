@@ -13,7 +13,7 @@ order: 1
 
   gtag('config', 'G-95H7WJPKDP');
 </script>
-<img style="float: left;padding-right: 20px;" src="picture2.png"  width="35%" height="35%">
+<img class="portrait" src="picture2.png" alt="Portrait of Tanu Kumar">
 
 
  I am a Governance Specialist at the World Bank. Previously, I was an Assistant Professor in the [Division of Politics and Economics](https://www.cgu.edu/school/ssspe/division-of-politics-economics/) at [Claremont Graduate University](https://www.cgu.edu), a faculty affiliate at the [Center for Effective Global Action](https://cega.berkeley.edu), and a non-resident fellow in the [Program on Governance and Local Development](https://gld.gu.se) at the University of Gothenburg.
@@ -31,6 +31,7 @@ I co-organize an annual conference on urban politics in the global south. Check 
 
 
 Photo by [Bhumi Purohit](https://www.bhumipurohit.com)
+{: .photo-credit}
 
 
 

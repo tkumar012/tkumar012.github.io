@@ -1,0 +1,140 @@
+---
+# Loads the Minima theme, then adds the site's own touches on top.
+# To go back to plain Minima, delete this file.
+---
+@import url("https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500&display=swap");
+@import "minima";
+
+/* Colors borrowed from the cover of Building Social Mobility */
+:root {
+  --berry: #8e2148;
+  --rose: #e5566d;
+  --sky: #9dd2e4;
+  --ink: #1d1a1c;
+}
+
+body { color: var(--ink); }
+
+/* Headings */
+.site-title,
+.post-title,
+.post-content h2 {
+  font-family: Newsreader, Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+}
+.post-title { font-size: 46px; }
+.post-content h2 { margin-top: 44px; font-size: 30px; }
+
+/* Header: the rooftop from the book cover, with its sky filling the full width */
+.site-header { border: 0; background: var(--sky); }
+.site-header::after {
+  content: "";
+  display: block;
+  height: 130px;
+  background: url("rooftop.jpg") left bottom / auto 100% no-repeat;
+}
+.page-content { padding-top: 40px; }
+.site-title, .site-title:visited { color: var(--ink); }
+.site-title:hover { color: var(--berry); text-decoration: none; }
+
+/* Links: a pale underline that fills in on hover */
+.post-content a,
+.art-credit a,
+.site-nav .page-link {
+  text-decoration: none;
+  background-image: linear-gradient(var(--rose), var(--rose));
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0 2px;
+  transition: background-size 0.3s ease, color 0.2s ease;
+}
+.post-content a, .post-content a:visited, .art-credit a, .art-credit a:visited { color: var(--berry); }
+.post-content a, .art-credit a { border-bottom: 1px solid #ecd3db; }
+.post-content a:hover,
+.art-credit a:hover,
+.site-nav .page-link:hover,
+.site-nav .page-link[aria-current] { background-size: 100% 2px; }
+.site-nav .page-link { color: var(--ink); padding-bottom: 3px; background-image: linear-gradient(var(--berry), var(--berry)); }
+.site-nav .page-link:hover { color: var(--berry); }
+a:focus-visible { outline: 2px solid var(--berry); outline-offset: 3px; }
+
+/* Home: portrait */
+.portrait {
+  float: left;
+  width: 35%;
+  margin: 6px 28px 16px 0;
+  border-radius: 3px;
+}
+.photo-credit, .art-credit { font-size: 14px; color: #6b6468; }
+
+/* Awards */
+.post-content .awards { list-style: none; margin-left: 0; }
+.awards li, p.awards { position: relative; padding-left: 26px; }
+.awards li::before, p.awards::before {
+  content: "\2605";
+  position: absolute;
+  left: 2px;
+  color: #d99a2b;
+}
+
+/* Book */
+.book-cover {
+  width: 100%;
+  max-width: 240px;
+  height: auto;
+  border-radius: 3px;
+  box-shadow: 0 2px 6px rgba(29, 26, 28, 0.2);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+.book-cover:hover {
+  transform: translateY(-4px) rotate(-1.5deg);
+  box-shadow: 0 14px 26px rgba(29, 26, 28, 0.24);
+}
+.post-content a.button, .post-content a.button:visited {
+  display: inline-block;
+  padding: 9px 20px;
+  border: 0;
+  border-radius: 3px;
+  color: #fff;
+  background: var(--berry);
+  transition: background-color 0.2s ease;
+}
+.post-content a.button:hover { background: #6f1737; }
+
+/* Footer: the street from the book cover illustration */
+.site-footer { border-top: 0; padding: 20px 30px 40px; }
+.street { display: block; width: 100%; max-width: 740px; height: auto; margin: 0 auto; border-radius: 3px; }
+.site-footer .art-credit { max-width: 740px; margin: 8px auto 0; }
+.book-cover + .art-credit { margin-top: 14px; }
+
+/* Same breakpoint and margins as Minima's text column */
+@media screen and (max-width: 800px) {
+  .site-footer { padding: 10px 15px 24px; }
+  .street, .site-footer .art-credit { max-width: 770px; }
+}
+@media screen and (max-width: 600px) {
+  .post-title { font-size: 38px; }
+  .portrait { float: none; display: block; width: 65%; margin: 0 0 32px; }
+  .site-header::after { height: 86px; }
+  .page-content { padding-top: 28px; }
+  .site-nav { z-index: 2; top: 6px; }
+  /* Finger-sized menu; the current page is colored instead of underlined */
+  .site-nav label[for="nav-trigger"] { width: 44px; height: 44px; }
+  .site-nav .menu-icon { width: 44px; height: 30px; padding-top: 14px; }
+  .site-nav .page-link { padding: 10px 14px; background-image: none; }
+  .site-nav .page-link[aria-current] { color: var(--berry); font-weight: 600; }
+}
+
+/* Gentle fade-in, only for visitors who haven't asked for less motion */
+@media (prefers-reduced-motion: no-preference) {
+  .post { animation: settle 0.5s ease-out; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .post-content a, .site-nav .page-link, .book-cover { transition: none; }
+  .book-cover:hover { transform: none; }
+}
+@keyframes settle {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
