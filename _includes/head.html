@@ -1,0 +1,9 @@
+{%- comment -%} Minima's head, plus a version on the stylesheet so browsers fetch the new one after each publish {%- endcomment -%}
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- seo -%}
+  <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}?v={{ site.time | date: "%s" }}">
+  {%- feed_meta -%}
+</head>
