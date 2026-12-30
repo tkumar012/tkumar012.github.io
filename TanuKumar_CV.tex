@@ -21,6 +21,12 @@
 \usepackage[dvipsnames]{xcolor}
 %\hypersetup{colorlinks=true, linkcolor=RoyalBlue, urlcolor=MidnightBlue}
 
+% Midnight blue for the name
+\definecolor{namecolor}{HTML}{191970}
+
+% Long section labels: wrap in the narrow left column without adding space to the row
+\newcommand{\cvlabel}[1]{\smash{\parbox[t]{\linewidth}{\raggedright\nohyphens{#1}}}}
+
 % Set font to Libertine, including math support
 \usepackage[osf]{libertine}
 %\usepackage{cmbright}
@@ -37,7 +43,7 @@
 \begin{document}
 
 % Name and date of last update to this document
-\noindent{\Huge \textbf{ Tanu Kumar}}
+\noindent\hspace*{6pt}{\Huge \textbf{\textcolor{namecolor}{Tanu Kumar}}}
 
 % --- Contact information and other items ---
 
@@ -61,7 +67,7 @@ www.tanukumar.com  &
 \setlength{\tabcolsep}{8pt}
 
 % Set the width of each column
-\begin{longtable}{p{1.5in}p{5in}}
+\begin{longtable}{p{1.1in}p{5.4in}}
 
 Research Areas & Development, South Asia,  citizen behavior, bureaucracy,  governance \\
 & \\
@@ -157,7 +163,7 @@ Working Papers
 %&``Ad-supported smartphones to bridge the digital gender gap: spillover design'' w/ P. Roessler and E. Agasha. Intervention in field. \\
 
 
-{{Invited Contributions}} 
+\cvlabel{Invited Contributions} 
 
 & \textbf{Kumar, T.} \href{https://doi.org/10.1017/S1537592725000714}{``Agency and autonomy at the margins of the modern Indian state.''} \textit{Perspectives on Politics} (review essay). 2025.\\
 &\\
@@ -184,9 +190,7 @@ Working Papers
 & \textbf{Kumar, T.}
  \href{https://www.comparativepoliticsnewsletter.org/wp-content/uploads/2020/05/Spring-Newsletter-2020.pdf}{``Subsidizing homeownership builds wealth, changes attitudes, and generates urban civic participation.''} in \textit{Newsletter of the Organized Section in Comparative Politics of the American Political Science Association} eds. Finkel, E., A. Lawrence and A. Mertha, 2020. \\
 &\\
-& \textbf{Kumar, T.} \href{http://onlinelibrary.wiley.com/doi/10.1111/gove.12241/abstract}{Review of \textit{Contesting the Indian City: Global Visions and the Politics of the Local}, ed. G. Shatkin (2014, Wiley-Blackwell).} \textit{Governance}, 2016. 
-
-\\
+& \textbf{Kumar, T.} \href{http://onlinelibrary.wiley.com/doi/10.1111/gove.12241/abstract}{Review of \textit{Contesting the Indian City: Global Visions and the Politics of the Local}, ed. G. Shatkin (2014, Wiley-Blackwell).} \textit{Governance}, 2016. \\
 
 & \\
 
@@ -298,7 +302,7 @@ responsiveness in rural India''} w/ G. Kruks-Wisner and J. Mayberry. Governance 
 
 
 
-{{Selected Presentations}} & \textbf{Invited Talks}\\
+\cvlabel{Selected Presentations} & \textbf{Invited Talks}\\
 &Bowdoin College, Department of Government, 2025\\
 & University of San Francisco, Politics Lab, 2025\\
 & PIPE Collaborative, University of Southern California, 2025 (cancelled)\\
@@ -400,7 +404,7 @@ responsiveness in rural India''} w/ G. Kruks-Wisner and J. Mayberry. Governance 
 &\\
 
 
-& \textbf{William \& Mary} \\
+& \textbf{William \& Mary} \\*
 &Political Behavior in Developing Democracies, Fall 2021 \\
 
 
@@ -417,7 +421,7 @@ responsiveness in rural India''} w/ G. Kruks-Wisner and J. Mayberry. Governance 
 %&\\
 
 
-{{Dissertation committees}}
+\cvlabel{Dissertation committees}
 & \textbf{Claremont Graduate University} \\
 
 &Lama Shaiekh, Mona Shadia, Rooppreet Sohal, Ibrahim Alsuhaibani, Jennifer Verdier, Nazif Sali, Lale Pakradounian, Ani Apyan, Chisanga Chanda, Annie Chu, Sally Albar, Amir Rashed \\
