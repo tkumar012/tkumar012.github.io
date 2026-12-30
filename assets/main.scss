@@ -102,16 +102,17 @@ a:focus-visible { outline: 2px solid var(--berry); outline-offset: 3px; }
 }
 .post-content a.button:hover { background: #6f1737; }
 
-/* Footer: the street from the book cover illustration */
-.site-footer { border-top: 0; padding: 20px 30px 40px; }
-.street { display: block; width: 100%; max-width: 740px; height: auto; margin: 0 auto; border-radius: 3px; }
-.site-footer .art-credit { max-width: 740px; margin: 8px auto 0; }
+/* Footer: the street from the book cover, edge to edge like the header.
+   Very wide screens trim the top and bottom instead of growing taller. */
+.site-footer { border-top: 0; padding: 20px 0 32px; }
+.street { display: block; width: 100%; height: auto; max-height: 420px; object-fit: cover; object-position: center 60%; }
+.site-footer .art-credit { max-width: 740px; margin: 10px auto 0; padding: 0 30px; }
 .book-cover + .art-credit { margin-top: 14px; }
 
 /* Same breakpoint and margins as Minima's text column */
 @media screen and (max-width: 800px) {
-  .site-footer { padding: 10px 15px 24px; }
-  .street, .site-footer .art-credit { max-width: 770px; }
+  .site-footer { padding: 10px 0 24px; }
+  .site-footer .art-credit { max-width: 770px; padding: 0 15px; }
 }
 @media screen and (max-width: 600px) {
   .post-title { font-size: 38px; }
