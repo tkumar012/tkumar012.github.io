@@ -115,7 +115,8 @@ a:focus-visible { outline: 2px solid var(--berry); outline-offset: 3px; }
 }
 @media screen and (max-width: 600px) {
   .post-title { font-size: 38px; }
-  .portrait { float: none; display: block; width: 65%; margin: 0 0 32px; }
+  /* No portrait on phones, so its photo credit goes too */
+  .portrait, .photo-credit { display: none; }
   .site-header::after { height: 86px; }
   .page-content { padding-top: 28px; }
   .site-nav { z-index: 2; top: 6px; }
