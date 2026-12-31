@@ -78,10 +78,20 @@ a:focus-visible { outline: 2px solid var(--berry); outline-offset: 3px; }
   color: #d99a2b;
 }
 
-/* Book */
+/* Book: the cover grows with the window. The row widens to the right by the
+   same amount, so the text beside it keeps its width. */
+.book {
+  --cover: clamp(240px, 22vw, 400px);
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+  width: calc(100% + var(--cover) - 240px);
+  margin-top: 1.5rem;
+}
+.book-art { flex: 0 0 var(--cover); text-align: center; }
+.book-text { flex: 1; min-width: 0; }
 .book-cover {
   width: 100%;
-  max-width: 240px;
   height: auto;
   border-radius: 3px;
   box-shadow: 0 2px 6px rgba(29, 26, 28, 0.2);
@@ -118,6 +128,9 @@ a:focus-visible { outline: 2px solid var(--berry); outline-offset: 3px; }
   .post-title { font-size: 38px; }
   /* No portrait on phones, so its photo credit goes too */
   .portrait, .photo-credit { display: none; }
+  /* Cover above the text, scaling with the screen */
+  .book { --cover: 70vw; display: block; width: auto; }
+  .book-art { width: var(--cover); margin: 0 auto 24px; }
   .site-header::after { height: 86px; }
   .page-content { padding-top: 28px; }
   .site-nav { z-index: 2; top: 6px; }
